@@ -79,5 +79,13 @@ t1.show_name()
 #student position 
 s1 = student("Lath Kimhorth", 5, "Mathematic")
 s1.show_name()
-    
-        
+
+msg = 'It\'s a sunny day'
+quote = "She said, \"Hello!\"" 
+print(msg)
+print(quote)      
+
+#String Slicing: This is when you can extract portions of a string. Here is the basic syntax:
+#str[start:stop:step]
+
+#in Operator: This returns a boolean that specifies whether the character or characters exist in the string or not:

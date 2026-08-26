@@ -185,6 +185,6 @@ g = thistuple_10.count("Airplane")
 print(f"We have the duplicate element of it is: {g}")
 
 #index() method use to know element position 
-
+# it syntax is tuple.index(value, start, end)
 f = h.index("Monkey")
 print(f"The index of monkey is: {f}")
