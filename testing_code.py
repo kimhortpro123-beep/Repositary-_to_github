@@ -64,3 +64,14 @@ print(f"The initial salary is: {emp.get_salary()}")
 emp.set_salary(4000)
 print(f"The update salary is: {emp.get_salary()}")
 
+'''
+Data Abstraction 
+Abstraction hides the internal implementation details while exposing only the 
+necessary functionality. It helps focus on "what to do" rather than "how to do it."
+ABC and abstractmethod in Python
+Python provides the abc module (Abstract 
+OOP.
+
+'''
+#Data Abstraction
+ 

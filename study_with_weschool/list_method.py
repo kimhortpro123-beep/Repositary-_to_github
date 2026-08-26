@@ -132,7 +132,7 @@ cars = ['Ford', 'Mitsubishi', 'BMW', 'VW','Toyota']
 
 cars.sort(key=myFunc)
 print(cars) #this function is sort from letter to letters
-
 #for oposite with this 
 cars.sort(reverse=True, key=myFunc)
-print(cars)
+print(cars) #we see the result is oposite to above 
+

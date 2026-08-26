@@ -308,7 +308,7 @@ print(i^j)
 b =i.union(j)
 print(f"The union result is: {b}")
 print(i | j)
-# updaate() set method 
+# updaate() set method or we use the symbol '|='
 
 x = {"apple", "banana", "cherry"}
 y = {"google", "microsoft", "apple"}
@@ -316,3 +316,6 @@ y = {"google", "microsoft", "apple"}
 x |= y
 
 print(x)
+
+# Join more than one set with the '|=' operator:
+#example we have three set 
